@@ -79,10 +79,23 @@ make cdi
 
 ## Flycast で動かす
 
+### run.bat を使う
+
 ```powershell
-.\build.bat run-cdi
+.\run.bat
 ```
 
+`C:\flycast\flycast.exe` で `vid_waitvbl.cdi` を起動します。
+イメージがまだなければ、先に `build.bat` でビルドしてから起動します。
+
+| コマンド          | 内容 |
+| ----------------- | ---- |
+| `.\run.bat`       | CDI を Flycast で起動 (`.\run.bat cdi` と同じ) |
+| `.\run.bat elf`   | ELF を Flycast で起動 |
+
+### その他の方法
+
+`.\build.bat run-cdi` でも起動できます。
 または、Flycast を起動して `vid_waitvbl.cdi` (または `vid_waitvbl.elf`) を開きます。
 BIOS がなくても Flycast の HLE BIOS で起動できます。
 
@@ -111,3 +124,4 @@ make run-cdi FLYCAST=/d/emu/flycast/flycast.exe
 | `main.c`     | サンプルプログラム本体 |
 | `Makefile`   | KOS 用 Makefile (ELF / CDI 作成、Flycast 起動) |
 | `build.bat`  | Windows から DreamSDK 環境で make を実行するバッチ |
+| `run.bat`    | Flycast でサンプルを起動するバッチ |
