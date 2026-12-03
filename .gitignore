@@ -1,0 +1,7 @@
+*.o
+*.elf
+*.bin
+*.BIN
+*.iso
+*.cdi
+cd_root/
